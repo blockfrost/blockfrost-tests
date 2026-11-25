@@ -25,6 +25,7 @@ import assetHistory from './assets/asset-history.js';
 import assetPolicyPolicyId from './assets/asset-policy-policy-id.js';
 import assetTransactions from './assets/asset-transactions.js';
 import assetTxs from './assets/asset-txs.js';
+import assetUppercaseId from './assets/asset-uppercase-id.js';
 import assetUtxos from './assets/asset-utxos.js';
 import assetsRoot from './assets/root.js';
 
@@ -145,6 +146,7 @@ export const previewFixtures = {
     ...assetPolicyPolicyId,
     ...assetTransactions,
     ...assetTxs,
+    ...assetUppercaseId,
     ...assetUtxos,
     ...assetsRoot,
   ],

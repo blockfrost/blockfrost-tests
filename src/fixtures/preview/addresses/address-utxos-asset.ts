@@ -89,4 +89,14 @@ export default [
       'addresses/addr_test1qre63def8pypvq95cw07lwy4hge4dl8e2nl36sa7h4amx56ycdz9a0l0yxcy9pe2sddxaym9hwy7wdzdu6mhwjattgms2p6puw/utxos/e68f1cea19752d1292b4be71b7f5d2b3219a15859c028f7454f66cdf74544555524f',
     ],
   },
+  {
+    id: 'addresses-address-utxos-asset-valid-on-chain-address-on-chain-asset-in-uppercase-or-mixed-case-hex_c0b0c1eee7bf',
+    testName:
+      'addresses/:address/utxos/:asset - valid on-chain address, on-chain asset in uppercase or mixed-case hex',
+    endpoints: [
+      'addresses/addr_test1qzttn9qfcwzd0c7whqv3p2ryynkktj9c45cgnjkq9n6tc9v6y6m63pymrzuxl6k0tq4tce9avm04wxvj6ayzs6nvx0mshk6rzv/utxos/2FE3C3364B443194B10954771C95819B8D6ED464033C21F03F8FACB569555344',
+      'addresses/addr_test1qzttn9qfcwzd0c7whqv3p2ryynkktj9c45cgnjkq9n6tc9v6y6m63pymrzuxl6k0tq4tce9avm04wxvj6ayzs6nvx0mshk6rzv/utxos/2fe3c3364b443194b10954771c95819b8d6ed464033c21f03f8facB569555344',
+    ],
+    response: error_404,
+  },
 ];
