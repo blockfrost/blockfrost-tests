@@ -22,6 +22,7 @@ import addressUtxosAsset from './addresses/address-utxos-asset.js';
 import asset from './assets/asset.js';
 import assetAddresses from './assets/asset-addresses.js';
 import assetHistory from './assets/asset-history.js';
+import assetOddLengthId from './assets/asset-odd-length-id.js';
 import assetPolicyPolicyId from './assets/asset-policy-policy-id.js';
 import assetTransactions from './assets/asset-transactions.js';
 import assetTxs from './assets/asset-txs.js';
@@ -143,6 +144,7 @@ export const previewFixtures = {
     ...asset,
     ...assetAddresses,
     ...assetHistory,
+    ...assetOddLengthId,
     ...assetPolicyPolicyId,
     ...assetTransactions,
     ...assetTxs,

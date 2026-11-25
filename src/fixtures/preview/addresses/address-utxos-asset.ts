@@ -99,4 +99,14 @@ export default [
     ],
     response: error_404,
   },
+  {
+    id: 'addresses-address-utxos-asset-valid-on-chain-address-asset-with-an-odd-count-of-hex-digits_6f65d1d480cf',
+    testName:
+      'addresses/:address/utxos/:asset - valid on-chain address, asset with an odd count of hex digits',
+    endpoints: [
+      'addresses/addr_test1qzttn9qfcwzd0c7whqv3p2ryynkktj9c45cgnjkq9n6tc9v6y6m63pymrzuxl6k0tq4tce9avm04wxvj6ayzs6nvx0mshk6rzv/utxos/2fe3c3364b443194b10954771c95819b8d6ed464033c21f03f8facb569555344a',
+      'addresses/addr_test1qzttn9qfcwzd0c7whqv3p2ryynkktj9c45cgnjkq9n6tc9v6y6m63pymrzuxl6k0tq4tce9avm04wxvj6ayzs6nvx0mshk6rzv/utxos/2fe3c3364b443194b10954771c95819b8d6ed464033c21f03f8facb56955534',
+    ],
+    response: error_400_assets,
+  },
 ];
