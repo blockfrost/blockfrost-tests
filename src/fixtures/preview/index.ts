@@ -38,6 +38,7 @@ import blocksHashOrNumberPrevious from './blocks/hash-or-number-previous.js';
 import blocksHashOrNumberTxs from './blocks/hash-or-number-txs.js';
 import blocksHashOrNumberTxsCbor from './blocks/hash-or-number-txs-cbor.js';
 import blocksSlotNumber from './blocks/slot-slot-number.js';
+import blocksHashUppercase from './blocks/hash-uppercase.js';
 
 import epochNumber from './epochs/number.js';
 import epochNumberBlocks from './epochs/number-blocks.js';
@@ -78,6 +79,7 @@ import scriptsHashJson from './scripts/hash-json.js';
 import scriptsHashCbor from './scripts/hash-cbor.js';
 import scriptsHashRedeemers from './scripts/hash-redeemers.js';
 import scriptsHashUtxos from './scripts/hash-utxos.js';
+import scriptsHashUppercase from './scripts/hash-uppercase.js';
 
 import txsTx from './txs/tx.js';
 import txsTxCbor from './txs/tx-cbor.js';
@@ -93,6 +95,7 @@ import txWithdrawals from './txs/tx-withdrawals.js';
 import txSubmit from './tx/submit.js';
 import swapsAsset from './swaps/asset.js';
 import txRequiredSigners from './txs/tx-required-signers.js';
+import txUppercaseHash from './txs/tx-uppercase-hash.js';
 import utilsAddressesXpub from './utils/addresses-xpub.js';
 import utilsTxsEvaluate from './utils/txs-evaluate.js';
 import utilsTxsEvaluateProtocol11 from './utils/txs-evaluate-protocol11.js';
@@ -111,6 +114,7 @@ import governanceProposalsHashIndexVotes from './governance/proposals/hash-cert-
 import governanceProposalsHashIndexMetadata from './governance/proposals/hash-cert-index-metadata.js';
 import governanceProposalsHashIndexParameters from './governance/proposals/hash-cert-index-parameters.js';
 import governanceProposalsHashIndexWithdrawals from './governance/proposals/hash-cert-index-withdrawals.js';
+import governanceProposalsHashUppercase from './governance/proposals/hash-uppercase.js';
 
 import governanceCommittee from './governance/committee/index.js';
 import governanceCommitteeVotes from './governance/committee/votes.js';
@@ -161,6 +165,7 @@ export const previewFixtures = {
     ...blocksHashOrNumberPrevious,
     ...blocksSlotNumber,
     ...blocksHashOrNumberTxsCbor,
+    ...blocksHashUppercase,
   ],
   epochs: [
     ...epochNumber,
@@ -198,6 +203,7 @@ export const previewFixtures = {
     ...scriptsHashCbor,
     ...scriptsHashRedeemers,
     ...scriptsHashUtxos,
+    ...scriptsHashUppercase,
   ],
   governance: [
     ...governanceDrep,
@@ -212,6 +218,7 @@ export const previewFixtures = {
     ...governanceProposalsHashIndexMetadata,
     ...governanceProposalsHashIndexParameters,
     ...governanceProposalsHashIndexWithdrawals,
+    ...governanceProposalsHashUppercase,
     ...governanceCommittee,
     ...governanceCommitteeVotes,
     ...governanceCommitteeCcIdVotes,
@@ -231,6 +238,7 @@ export const previewFixtures = {
     ...txStakes,
     ...txUtxos,
     ...txRedeemers,
+    ...txUppercaseHash,
   ],
   utils: [
     ...utilsAddressesXpub,
