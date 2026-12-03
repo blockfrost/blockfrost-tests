@@ -10,14 +10,23 @@ import utilsTxsEvaluateUtxos from './utils/txs-evaluate-utxos.js';
 import assetUtxos from './assets/asset-utxos.js';
 import swapsAsset from './swaps/asset.js';
 import governanceDreps from './governance/dreps.js';
+import governanceDrepIdErrors from './governance/drep-id-errors.js';
+import governanceProposalCertIndexErrors from './governance/proposal-cert-index-errors.js';
+import metadataErrors from './metadata/errors.js';
+import rootWrongMethod from './root/wrong-method.js';
+import txSubmitContentType from './tx/submit-content-type.js';
+import txsErrors from './txs/errors.js';
 
 export const commonFixtures = {
   health: [...healthRoot, ...healthClock],
-  root: [...root],
+  root: [...root, ...rootWrongMethod],
   assets: [...assetUtxos],
   swaps: [...swapsAsset],
   blocks: [...blocksLatest, ...blocksLatestTxs, ...blocksLatestTxsCbor],
   epochs: [...epochsLatest],
   utils: [...utilsTxsEvaluate, ...utilsTxsEvaluateUtxos],
-  governance: [...governanceDreps],
+  governance: [...governanceDreps, ...governanceDrepIdErrors, ...governanceProposalCertIndexErrors],
+  metadata: [...metadataErrors],
+  tx: [...txSubmitContentType],
+  txs: [...txsErrors],
 };

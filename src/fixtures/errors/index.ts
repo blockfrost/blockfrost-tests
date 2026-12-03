@@ -85,3 +85,15 @@ export const error_400_cert_index = {
   message: 'params/cert_index must be integer',
   status_code: 400,
 };
+
+export const error_400_metadata_label = {
+  error: 'Bad Request',
+  message: 'Missing, out of range or malformed label.',
+  status_code: 400,
+};
+
+export const error_400_drep_id = {
+  error: 'Bad Request',
+  message: 'Invalid or malformed drep id.',
+  status_code: 400,
+};
