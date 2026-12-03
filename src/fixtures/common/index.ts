@@ -14,6 +14,7 @@ import governanceDrepIdErrors from './governance/drep-id-errors.js';
 import governanceProposalCertIndexErrors from './governance/proposal-cert-index-errors.js';
 import metadataErrors from './metadata/errors.js';
 import rootWrongMethod from './root/wrong-method.js';
+import txSubmitContentType from './tx/submit-content-type.js';
 import txsErrors from './txs/errors.js';
 
 export const commonFixtures = {
@@ -26,5 +27,6 @@ export const commonFixtures = {
   utils: [...utilsTxsEvaluate, ...utilsTxsEvaluateUtxos],
   governance: [...governanceDreps, ...governanceDrepIdErrors, ...governanceProposalCertIndexErrors],
   metadata: [...metadataErrors],
+  tx: [...txSubmitContentType],
   txs: [...txsErrors],
 };
