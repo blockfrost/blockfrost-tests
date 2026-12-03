@@ -13,11 +13,12 @@ import governanceDreps from './governance/dreps.js';
 import governanceDrepIdErrors from './governance/drep-id-errors.js';
 import governanceProposalCertIndexErrors from './governance/proposal-cert-index-errors.js';
 import metadataErrors from './metadata/errors.js';
+import rootWrongMethod from './root/wrong-method.js';
 import txsErrors from './txs/errors.js';
 
 export const commonFixtures = {
   health: [...healthRoot, ...healthClock],
-  root: [...root],
+  root: [...root, ...rootWrongMethod],
   assets: [...assetUtxos],
   swaps: [...swapsAsset],
   blocks: [...blocksLatest, ...blocksLatestTxs, ...blocksLatestTxsCbor],
