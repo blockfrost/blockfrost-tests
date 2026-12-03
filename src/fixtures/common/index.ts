@@ -10,6 +10,7 @@ import utilsTxsEvaluateUtxos from './utils/txs-evaluate-utxos.js';
 import assetUtxos from './assets/asset-utxos.js';
 import swapsAsset from './swaps/asset.js';
 import governanceDreps from './governance/dreps.js';
+import txsErrors from './txs/errors.js';
 
 export const commonFixtures = {
   health: [...healthRoot, ...healthClock],
@@ -20,4 +21,5 @@ export const commonFixtures = {
   epochs: [...epochsLatest],
   utils: [...utilsTxsEvaluate, ...utilsTxsEvaluateUtxos],
   governance: [...governanceDreps],
+  txs: [...txsErrors],
 };
