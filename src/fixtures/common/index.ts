@@ -10,6 +10,7 @@ import utilsTxsEvaluateUtxos from './utils/txs-evaluate-utxos.js';
 import assetUtxos from './assets/asset-utxos.js';
 import swapsAsset from './swaps/asset.js';
 import governanceDreps from './governance/dreps.js';
+import governanceDrepIdErrors from './governance/drep-id-errors.js';
 import metadataErrors from './metadata/errors.js';
 import txsErrors from './txs/errors.js';
 
@@ -21,7 +22,7 @@ export const commonFixtures = {
   blocks: [...blocksLatest, ...blocksLatestTxs, ...blocksLatestTxsCbor],
   epochs: [...epochsLatest],
   utils: [...utilsTxsEvaluate, ...utilsTxsEvaluateUtxos],
-  governance: [...governanceDreps],
+  governance: [...governanceDreps, ...governanceDrepIdErrors],
   metadata: [...metadataErrors],
   txs: [...txsErrors],
 };

@@ -91,3 +91,9 @@ export const error_400_metadata_label = {
   message: 'Missing, out of range or malformed label.',
   status_code: 400,
 };
+
+export const error_400_drep_id = {
+  error: 'Bad Request',
+  message: 'Invalid or malformed drep id.',
+  status_code: 400,
+};
