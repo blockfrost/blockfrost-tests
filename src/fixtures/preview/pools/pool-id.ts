@@ -340,6 +340,7 @@ export default [
       registration: [
         'dec59958a0e848e65112f4d9dcfd821b4713ba2dd5a4dbcd1528be662565af16',
         'd244aa8ccc75dd92b3de207a7b22307786454b1af584761150429481aa120186',
+        'b3cbf1c8d58a11272b5c3a8a438dad59fc2c0f80bd8311325286d30df69686ee',
       ],
       retirement: [],
       calidus_key: {
