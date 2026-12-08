@@ -734,4 +734,44 @@ export default [
       },
     ],
   },
+  // Blockfrost lists a `leader` row of amount 0 for epoch 890
+  {
+    id: 'accounts-stake-address-rewards-leader-reward-of-zero_5dff378f40c8',
+    testName: 'accounts/:stake_address/rewards - leader reward of zero',
+    endpoints: [
+      'accounts/stake_test1upyrg0gn898nnfeal4c8j0536d9hrdlh82cu9kd39s26mgsd90gfn/rewards?count=5&page=111',
+    ],
+    response: [
+      {
+        epoch: 890,
+        amount: '0',
+        pool_id: 'pool1elet8uart9cuw3lmntqhfn2f44rf52dg6v5ppzkcysxx268s43n',
+        type: 'leader',
+      },
+      {
+        epoch: 890,
+        amount: '24645801',
+        pool_id: 'pool1knap9hldvhww0fjqew26sxkfjpj3c8tp8uuj7j3729lzqn9x70r',
+        type: 'member',
+      },
+      {
+        epoch: 891,
+        amount: '365464791',
+        pool_id: 'pool1elet8uart9cuw3lmntqhfn2f44rf52dg6v5ppzkcysxx268s43n',
+        type: 'leader',
+      },
+      {
+        epoch: 892,
+        amount: '364323639',
+        pool_id: 'pool1elet8uart9cuw3lmntqhfn2f44rf52dg6v5ppzkcysxx268s43n',
+        type: 'leader',
+      },
+      {
+        epoch: 893,
+        amount: '355420578',
+        pool_id: 'pool1elet8uart9cuw3lmntqhfn2f44rf52dg6v5ppzkcysxx268s43n',
+        type: 'leader',
+      },
+    ],
+  },
 ];

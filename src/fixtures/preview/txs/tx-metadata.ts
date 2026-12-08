@@ -19,4 +19,13 @@ export default [
       },
     ],
   },
+  // the metadatum under the label is a list, and `json_metadata` is that list
+  {
+    id: 'txs-hash-metadata-metadata-whose-top-level-is-a-list_58e500005a02',
+    testName: 'txs/:hash/metadata - metadata whose top level is a list',
+    endpoints: ['txs/3e0565c12e3a3762ca89a264c21d240475246d92f5d16a7a66e505a455912d5e/metadata'],
+    response: [
+      { label: '1564', json_metadata: [2, [['ts-sdk.documentation.example', { infoA: 5 }]]] },
+    ],
+  },
 ];
