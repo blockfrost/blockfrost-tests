@@ -291,4 +291,19 @@ export default [
       script: false,
     },
   },
+  // a testnet address is of another network here, on every route
+  {
+    id: 'addresses-address-address-of-another-network_47b078ca9ccf',
+    testName: 'addresses/:address - address of another network',
+    endpoints: [
+      'addresses/addr_test1qz93grfnssuxr00vyutc92tw6dgj4jxtnsxzvf2as04harx9v4sp0psum0jrw94ldemxr5v5v87wcmtsc57ckjg968cqlq4rsm',
+      'addresses/addr_test1qz93grfnssuxr00vyutc92tw6dgj4jxtnsxzvf2as04harx9v4sp0psum0jrw94ldemxr5v5v87wcmtsc57ckjg968cqlq4rsm/extended',
+      'addresses/addr_test1qz93grfnssuxr00vyutc92tw6dgj4jxtnsxzvf2as04harx9v4sp0psum0jrw94ldemxr5v5v87wcmtsc57ckjg968cqlq4rsm/total',
+      'addresses/addr_test1qz93grfnssuxr00vyutc92tw6dgj4jxtnsxzvf2as04harx9v4sp0psum0jrw94ldemxr5v5v87wcmtsc57ckjg968cqlq4rsm/utxos',
+      'addresses/addr_test1qz93grfnssuxr00vyutc92tw6dgj4jxtnsxzvf2as04harx9v4sp0psum0jrw94ldemxr5v5v87wcmtsc57ckjg968cqlq4rsm/utxos/lovelace',
+      'addresses/addr_test1qz93grfnssuxr00vyutc92tw6dgj4jxtnsxzvf2as04harx9v4sp0psum0jrw94ldemxr5v5v87wcmtsc57ckjg968cqlq4rsm/transactions',
+      'addresses/addr_test1qz93grfnssuxr00vyutc92tw6dgj4jxtnsxzvf2as04harx9v4sp0psum0jrw94ldemxr5v5v87wcmtsc57ckjg968cqlq4rsm/txs',
+    ],
+    response: error_400_addresses,
+  },
 ];

@@ -1,3 +1,4 @@
+import { error_400_accounts } from '../../errors/index.js';
 import { expect } from 'vitest';
 import { getPaginationFixtures } from '../../../index.js';
 
@@ -259,5 +260,25 @@ export default [
       withdrawable_amount: expect.toBeAdaQuantity(),
       pool_id: null,
     },
+  },
+  // a testnet stake address is malformed here, on every route but
+  // `accounts/:stake_address/transactions`
+  {
+    id: 'accounts-stake-address-stake-address-of-another-network_d7bd430bbbb1',
+    testName: 'accounts/:stake_address - stake address of another network',
+    endpoints: [
+      'accounts/stake_test1uzh390qu4xgcv7xhjsxypys2rw334sztwdr6642jfvl8p9czvu3yu',
+      'accounts/stake_test1uzh390qu4xgcv7xhjsxypys2rw334sztwdr6642jfvl8p9czvu3yu/rewards',
+      'accounts/stake_test1uzh390qu4xgcv7xhjsxypys2rw334sztwdr6642jfvl8p9czvu3yu/history',
+      'accounts/stake_test1uzh390qu4xgcv7xhjsxypys2rw334sztwdr6642jfvl8p9czvu3yu/delegations',
+      'accounts/stake_test1uzh390qu4xgcv7xhjsxypys2rw334sztwdr6642jfvl8p9czvu3yu/registrations',
+      'accounts/stake_test1uzh390qu4xgcv7xhjsxypys2rw334sztwdr6642jfvl8p9czvu3yu/withdrawals',
+      'accounts/stake_test1uzh390qu4xgcv7xhjsxypys2rw334sztwdr6642jfvl8p9czvu3yu/mirs',
+      'accounts/stake_test1uzh390qu4xgcv7xhjsxypys2rw334sztwdr6642jfvl8p9czvu3yu/addresses',
+      'accounts/stake_test1uzh390qu4xgcv7xhjsxypys2rw334sztwdr6642jfvl8p9czvu3yu/addresses/assets',
+      'accounts/stake_test1uzh390qu4xgcv7xhjsxypys2rw334sztwdr6642jfvl8p9czvu3yu/addresses/total',
+      'accounts/stake_test1uzh390qu4xgcv7xhjsxypys2rw334sztwdr6642jfvl8p9czvu3yu/utxos',
+    ],
+    response: error_400_accounts,
   },
 ];
