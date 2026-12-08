@@ -1,3 +1,4 @@
+import { error_404 } from '../../errors/index.js';
 import { expect } from 'vitest';
 
 export default [
@@ -3259,5 +3260,12 @@ export default [
         ],
       },
     },
+  },
+  // a Byron epoch has no protocol parameters
+  {
+    id: 'epochs-number-parameters-byron-epoch_581380564321',
+    testName: 'epochs/:number/parameters - byron epoch',
+    endpoints: ['epochs/0/parameters', 'epochs/207/parameters'],
+    response: error_404,
   },
 ];

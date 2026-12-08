@@ -263,4 +263,19 @@ export default [
     response: error_400_addresses,
     endpoints: ['addresses/addr_vkh1uwu'],
   },
+  // a mainnet address is of another network here, on every route
+  {
+    id: 'addresses-address-address-of-another-network_315132673b90',
+    testName: 'addresses/:address - address of another network',
+    endpoints: [
+      'addresses/addr1q9fuk5dd5uuu4rgrhuz0fn0wtfa92xrxk6eqjj3pxdcxjmqhdgmeu75rcag43zsmvgk8rjx4gsyekmzj46djwfkwsueqj5self',
+      'addresses/addr1q9fuk5dd5uuu4rgrhuz0fn0wtfa92xrxk6eqjj3pxdcxjmqhdgmeu75rcag43zsmvgk8rjx4gsyekmzj46djwfkwsueqj5self/extended',
+      'addresses/addr1q9fuk5dd5uuu4rgrhuz0fn0wtfa92xrxk6eqjj3pxdcxjmqhdgmeu75rcag43zsmvgk8rjx4gsyekmzj46djwfkwsueqj5self/total',
+      'addresses/addr1q9fuk5dd5uuu4rgrhuz0fn0wtfa92xrxk6eqjj3pxdcxjmqhdgmeu75rcag43zsmvgk8rjx4gsyekmzj46djwfkwsueqj5self/utxos',
+      'addresses/addr1q9fuk5dd5uuu4rgrhuz0fn0wtfa92xrxk6eqjj3pxdcxjmqhdgmeu75rcag43zsmvgk8rjx4gsyekmzj46djwfkwsueqj5self/utxos/lovelace',
+      'addresses/addr1q9fuk5dd5uuu4rgrhuz0fn0wtfa92xrxk6eqjj3pxdcxjmqhdgmeu75rcag43zsmvgk8rjx4gsyekmzj46djwfkwsueqj5self/transactions',
+      'addresses/addr1q9fuk5dd5uuu4rgrhuz0fn0wtfa92xrxk6eqjj3pxdcxjmqhdgmeu75rcag43zsmvgk8rjx4gsyekmzj46djwfkwsueqj5self/txs',
+    ],
+    response: error_400_addresses,
+  },
 ];

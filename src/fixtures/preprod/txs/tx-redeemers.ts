@@ -99,4 +99,11 @@ export default [
       },
     ]),
   },
+  // a Shelley transaction has no redeemers
+  {
+    id: 'txs-tx-redeemers-shelley-tx_8cd2d3fc3c19',
+    testName: 'txs/:tx/redeemers - shelley tx',
+    endpoints: ['txs/a3d6f2627a56fe7921eeda546abfe164321881d41549b7f2fbf09ea0b718d758/redeemers'],
+    response: [],
+  },
 ];

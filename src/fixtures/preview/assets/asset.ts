@@ -307,4 +307,92 @@ export default [
       metadata: null,
     },
   },
+  // CIP-25 v1 metadata with nested `files` and `attributes`
+  {
+    id: 'assets-asset-cip-25v1-nft-with-files-and-attributes_13f54c2409ef',
+    testName: 'assets/:asset - CIP25v1 NFT with files and attributes',
+    endpoints: [
+      'assets/7e45118272daec25d07395db991611d723bece256191d1926bb612f550494f4e4545523130386365613734',
+    ],
+    response: {
+      asset:
+        '7e45118272daec25d07395db991611d723bece256191d1926bb612f550494f4e4545523130386365613734',
+      policy_id: '7e45118272daec25d07395db991611d723bece256191d1926bb612f5',
+      asset_name: '50494f4e4545523130386365613734',
+      fingerprint: 'asset1qgugd7yv58tsnsc08ehgwzr3300nr2j50leahu',
+      quantity: expect.toBeAssetQuantity(),
+      initial_mint_tx_hash: '2feec0f801fe429b5fff62b867636801c5375a5d69f1f63edf6a3600a68df854',
+      mint_or_burn_count: expect.toBeGreaterThanOrEqual(1),
+      onchain_metadata: {
+        ID: '108cea74',
+        name: 'PIONEER: 108cea74',
+        files: [
+          { src: 'ipfs://QmZrdkBs8qDvS9xt8iuMwc2dvY39zUBDHWiqxunUmchNzV', mediaType: 'video/mp4' },
+          { src: 'ipfs://QmRGUpwdQuyYCJsAWmpoqaiTqzWv3YtztQtB23DUqEu6Pd', mediaType: 'image/jpeg' },
+        ],
+        image: 'ipfs://QmPdpwvqBVqgkNT5CjD9ducSaSJp9XCRFcN4t5EVLsURpa',
+        mediaType: 'image/jpeg',
+        attributes: {
+          Type: 'Art',
+          Piece: 'Lovelace',
+          Artist: 'Projekt',
+          Rarity: 'Gold',
+          Series: 'Pioneers',
+          Creator: 'Mycelial Gallery',
+        },
+        description: 'Ada Lovelace, minted by Mycelial Gallery.',
+        temperature: '',
+      },
+      metadata: expect.toBeOneOf([expect.any(Object), null]),
+      onchain_metadata_standard: 'CIP25v1',
+      onchain_metadata_extra: null,
+    },
+  },
+  // the mint carries no metadata for the asset, so `onchain_metadata` is null and
+  // not an empty object
+  {
+    id: 'assets-asset-asset-minted-without-on-chain-metadata_6971cb66e829',
+    testName: 'assets/:asset - asset minted without on-chain metadata',
+    endpoints: ['assets/0fc29efef4a81d1f258e91a3563a46c3141b8b3e0d83034cb5ef653354757832'],
+    response: {
+      asset: '0fc29efef4a81d1f258e91a3563a46c3141b8b3e0d83034cb5ef653354757832',
+      policy_id: '0fc29efef4a81d1f258e91a3563a46c3141b8b3e0d83034cb5ef6533',
+      asset_name: '54757832',
+      fingerprint: 'asset1sgd0jzd2lycdnkfvfware6yyy8fe9gc6hdlth3',
+      quantity: expect.toBeAssetQuantity(),
+      initial_mint_tx_hash: 'f0848484a43bc2a3c275cb8d4fe23d64194328c46829b1e4fed8fa347cf89cd8',
+      mint_or_burn_count: expect.toBeGreaterThanOrEqual(1),
+      onchain_metadata: null,
+      metadata: expect.toBeOneOf([expect.any(Object), null]),
+      onchain_metadata_standard: null,
+      onchain_metadata_extra: null,
+    },
+  },
+  // CIP-25 v1 metadata whose keys hold spaces
+  {
+    id: 'assets-asset-cip-25v1-nft-with-spaces-in-metadata-keys_0c48da739e21',
+    testName: 'assets/:asset - CIP25v1 NFT with spaces in metadata keys',
+    endpoints: [
+      'assets/5f7e3c286a9f9817ed92cd6791122a3066ece2b54ca0d2eea73d3a036661313636613462363539366365306362376338336531633037626631373533',
+    ],
+    response: {
+      asset:
+        '5f7e3c286a9f9817ed92cd6791122a3066ece2b54ca0d2eea73d3a036661313636613462363539366365306362376338336531633037626631373533',
+      policy_id: '5f7e3c286a9f9817ed92cd6791122a3066ece2b54ca0d2eea73d3a03',
+      asset_name: '6661313636613462363539366365306362376338336531633037626631373533',
+      fingerprint: 'asset1ur8lhm2f2tqm6fp8e2zm6uzgw895qsg5zzul3x',
+      quantity: expect.toBeAssetQuantity(),
+      initial_mint_tx_hash: '0b9d5a83f0f440c6d248ccae837e7520a7d3cac074db28a522bc74afda7b70ab',
+      mint_or_burn_count: expect.toBeGreaterThanOrEqual(2),
+      onchain_metadata: {
+        name: 'Ballot',
+        image: 'ipfs://QmTEpE2XS9KSRy8LMZwKKgTkq4J6uFHMNPEtururByEzuR',
+        'Powered by': 'Open Chainvote',
+        'Cast Your Vote At': 'http://localhost:8080',
+      },
+      metadata: expect.toBeOneOf([expect.any(Object), null]),
+      onchain_metadata_standard: 'CIP25v1',
+      onchain_metadata_extra: null,
+    },
+  },
 ];

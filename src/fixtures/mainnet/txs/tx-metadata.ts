@@ -29,4 +29,11 @@ export default [
       },
     ],
   },
+  // the metadatum under a label is a list, and `json_metadata` is that list
+  {
+    id: 'txs-hash-metadata-metadata-whose-top-level-is-a-list_e6e0c87007e5',
+    testName: 'txs/:hash/metadata - metadata whose top level is a list',
+    endpoints: ['txs/9eba92f7c55ceca5a8986bb2c0d47db844784b155f8e6d898c0002a3296587ad/metadata'],
+    response: [{ label: '1564', json_metadata: [1, [['run-lite', { '0': '' }]]] }],
+  },
 ];

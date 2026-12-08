@@ -1,3 +1,4 @@
+import { error_400_accounts } from '../../errors/index.js';
 import { expect } from 'vitest';
 export default [
   {
@@ -216,5 +217,25 @@ export default [
       withdrawable_amount: expect.toBeAdaQuantity(),
       pool_id: null,
     },
+  },
+  // a mainnet stake address is malformed here, on every route but
+  // `accounts/:stake_address/transactions`
+  {
+    id: 'accounts-stake-address-stake-address-of-another-network_7567eaaf4eda',
+    testName: 'accounts/:stake_address - stake address of another network',
+    endpoints: [
+      'accounts/stake1u84zq5hv7ar95xcj6hzgh9n6fu9jlpsn8vaf5medwkvzznqeqaces',
+      'accounts/stake1u84zq5hv7ar95xcj6hzgh9n6fu9jlpsn8vaf5medwkvzznqeqaces/rewards',
+      'accounts/stake1u84zq5hv7ar95xcj6hzgh9n6fu9jlpsn8vaf5medwkvzznqeqaces/history',
+      'accounts/stake1u84zq5hv7ar95xcj6hzgh9n6fu9jlpsn8vaf5medwkvzznqeqaces/delegations',
+      'accounts/stake1u84zq5hv7ar95xcj6hzgh9n6fu9jlpsn8vaf5medwkvzznqeqaces/registrations',
+      'accounts/stake1u84zq5hv7ar95xcj6hzgh9n6fu9jlpsn8vaf5medwkvzznqeqaces/withdrawals',
+      'accounts/stake1u84zq5hv7ar95xcj6hzgh9n6fu9jlpsn8vaf5medwkvzznqeqaces/mirs',
+      'accounts/stake1u84zq5hv7ar95xcj6hzgh9n6fu9jlpsn8vaf5medwkvzznqeqaces/addresses',
+      'accounts/stake1u84zq5hv7ar95xcj6hzgh9n6fu9jlpsn8vaf5medwkvzznqeqaces/addresses/assets',
+      'accounts/stake1u84zq5hv7ar95xcj6hzgh9n6fu9jlpsn8vaf5medwkvzznqeqaces/addresses/total',
+      'accounts/stake1u84zq5hv7ar95xcj6hzgh9n6fu9jlpsn8vaf5medwkvzznqeqaces/utxos',
+    ],
+    response: error_400_accounts,
   },
 ];
