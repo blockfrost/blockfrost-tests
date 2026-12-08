@@ -94,4 +94,26 @@ export default [
     ],
     response: [],
   },
+  // Blockfrost lists a `leader` row of amount 0 for epoch 44
+  {
+    id: 'accounts-stake-address-rewards-leader-reward-of-zero_163495906d74',
+    testName: 'accounts/:stake_address/rewards - leader reward of zero',
+    endpoints: [
+      'accounts/stake_test1uqxtxpvp4yw94wssuhz89xqvnn84k35h8hdmuhgcdj42ncs9al343/rewards?count=2&page=1',
+    ],
+    response: [
+      {
+        epoch: 44,
+        amount: '0',
+        pool_id: 'pool1xaj5w5m3ra8xypv58h4djvjkm08j94nu9w49nadlyyduqx6h5dp',
+        type: 'leader',
+      },
+      {
+        epoch: 45,
+        amount: '113097448',
+        pool_id: 'pool1xaj5w5m3ra8xypv58h4djvjkm08j94nu9w49nadlyyduqx6h5dp',
+        type: 'leader',
+      },
+    ],
+  },
 ];
